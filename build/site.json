@@ -761,6 +761,14 @@
       "src": "content/en/easter-in-georgia.md",
       "kicker": "Practical",
       "pair": "easter"
+    },
+    {
+      "slug": "pasha-v-gruzii",
+      "lang": "ru",
+      "src": "content/ru/pasha-v-gruzii.md",
+      "kicker": "Полезное",
+      "pair": "easter",
+      "key": "easter-ru"
     }
   ],
   "name_ru": "Путеводитель по Грузии"
