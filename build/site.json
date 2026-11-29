@@ -485,6 +485,13 @@
       "pair": "ureki"
     },
     {
+      "slug": "kobuleti",
+      "lang": "en",
+      "src": "content/en/kobuleti.md",
+      "kicker": "Destinations",
+      "pair": "kobuleti"
+    },
+    {
       "slug": "kanon-dashbashi",
       "lang": "ru",
       "src": "content/ru/kanon-dashbashi.md",
