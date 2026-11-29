@@ -182,6 +182,18 @@ def slugify(s):
     return s[:60] or "s"
 
 
+COMPETITORS = [l.strip().lower() for l in (pathlib.Path(__file__).with_name("competitors.txt")).read_text(encoding="utf-8").splitlines()
+               if l.strip() and not l.strip().startswith("#")]
+
+
+def is_competitor(href):
+    if not href.startswith("http"):
+        return False
+    h = (urllib.parse.urlparse(href).hostname or "").lower()
+    h = h[4:] if h.startswith("www.") else h
+    return any(h == c or h.endswith("." + c) for c in COMPETITORS)
+
+
 def inline(s):
     s = esc(s)
     s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
@@ -190,6 +202,8 @@ def inline(s):
 
     def link(m):
         text, href = m.group(1), html.unescape(m.group(2))
+        if is_competitor(href):  # владелец 29.11.2026: на конкурентов — имя без активной ссылки
+            return text
         attrs = f' href="{esc(href)}"'
         if href.startswith("http") and not href.startswith(BASE):
             attrs += ' rel="noopener"'

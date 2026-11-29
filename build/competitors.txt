@@ -1,0 +1,36 @@
+# Сайты конкурентов: тревел-блоги, гайды, агрегаторы туров и жилья.
+# Владелец 29.11.2026: имя и цитату можно, активную ссылку — нельзя. Сборщик превращает такие ссылки в текст.
+# Один домен на строку, поддомены покрываются. Официальные сайты (georgia.travel, *.gov.ge, kutaisi.travel) сюда не вносить.
+wander-lush.org
+caravanistan.com
+lonelyplanet.com
+tripadvisor.com
+tripadvisor.ru
+wanderlog.com
+georgiantravelguide.com
+nomadicmatt.com
+madloba.info
+maptons.com
+eastroute.com
+georgianholidays.com
+evendo.com
+booking.com
+expedia.com
+trip.com
+viator.com
+getyourguide.com
+klook.com
+peek.com
+rome2rio.com
+parentingandpassports.com
+travelmadmum.com
+againstthecompass.com
+theculturetrip.com
+tripster.ru
+sputnik8.com
+tourister.ru
+travel.yandex.ru
+kudago.com
+otzovik.com
+tonkosti.ru
+travelask.ru
