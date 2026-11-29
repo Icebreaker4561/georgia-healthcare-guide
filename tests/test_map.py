@@ -181,7 +181,7 @@ class MapPages(unittest.TestCase):
     def test_json_ld_places(self):
         for lang in ("en", "ru"):
             h, data = map_data(lang)
-            lds = [json.loads(x) for x in re.findall(r'<script type="application/ld+json">(.*?)</script>', h, re.S)]
+            lds = [json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)]
             lst = next(x for x in lds if x.get("@type") == "ItemList")
             self.assertEqual(lst["numberOfItems"], len(data))
             for it in lst["itemListElement"]:
