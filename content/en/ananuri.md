@@ -13,6 +13,9 @@ card_desc: Ananuri Fortress and Zhinvali Reservoir: getting there and back from 
 updated: 2026-11-21
 published: 2026-11-21
 og: ananuri-fortress.webp
+geo: 42.1636, 44.7039
+map_cat: hist
+map_note: A fortress on the shore of the Zhinvali reservoir.
 ---
 
 <!-- текст -->

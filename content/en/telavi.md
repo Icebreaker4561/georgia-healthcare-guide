@@ -13,6 +13,9 @@ card_desc: The Gombori Pass road from Tbilisi, winter closures, summer heat, the
 updated: 2026-11-22
 published: 2026-11-20
 og: batonis-tsikhe.webp
+geo: 41.9167, 45.4833
+map_cat: city
+map_note: The heart of Kakheti and its wine routes.
 ---
 
 <!-- текст -->

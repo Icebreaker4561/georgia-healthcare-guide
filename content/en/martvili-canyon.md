@@ -13,6 +13,9 @@ card_desc: "Three natural monuments near Kutaisi: the canyon boat, the hanging t
 updated: 2026-11-19
 published: 2026-11-19
 og: martvili-canyon-boat.webp
+geo: 42.4572, 42.3769
+map_cat: nature
+map_note: An emerald river in a canyon, with boat rides.
 ---
 
 > [!facts] In short

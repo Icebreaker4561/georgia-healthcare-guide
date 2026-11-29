@@ -13,6 +13,9 @@ card_desc: Ski areas, the road from Tbilisi, the Kukushka train, the season and 
 updated: 2026-11-20
 published: 2026-11-20
 og: didveli-beginners.webp
+geo: 41.75, 43.5333
+map_cat: mount
+map_note: A ski resort in the pine forest.
 ---
 
 > [!facts] In short

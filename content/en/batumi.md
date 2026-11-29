@@ -13,6 +13,9 @@ card_desc: "The Black Sea city: what to see, the beach, weather by month, the su
 updated: 2026-11-19
 published: 2026-11-19
 og: batumi-boulevard.webp
+geo: 41.6458, 41.6417
+map_cat: city
+map_note: The main Black Sea resort: the boulevard, beaches and new architecture.
 ---
 
 > [!facts] In short

@@ -13,6 +13,9 @@ card_desc: Пещерный город XII века: история, что вн
 updated: 2026-11-19
 published: 2026-11-19
 og: vardzia-cliff.webp
+geo: 41.3728, 43.2575
+map_cat: hist
+map_note: Пещерный монастырь XII века, высеченный в скале.
 ---
 
 > [!facts] Коротко

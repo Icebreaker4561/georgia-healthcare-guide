@@ -13,6 +13,9 @@ card_desc: "Georgia's capital: Sameba, Old Tbilisi, museums and Mtatsminda, plus
 updated: 2026-11-19
 published: 2026-11-19
 og: tbilisi-old-town.webp
+geo: 41.7225, 44.7925
+map_cat: city
+map_note: The capital: the old town, sulphur baths and Narikala fortress above the Mtkvari.
 ---
 
 > [!facts] In short

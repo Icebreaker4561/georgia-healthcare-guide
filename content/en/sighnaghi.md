@@ -13,6 +13,10 @@ card_desc: "The wine region: the hill town, Bodbe Monastery, qvevri, safe tastin
 updated: 2026-11-19
 published: 2026-11-19
 og: sighnaghi-hill-town.webp
+geo: 41.6186, 45.9217
+map_cat: city
+map_note: A hilltop town overlooking the Alazani Valley.
+map_name: Sighnaghi
 ---
 
 > [!facts] In short

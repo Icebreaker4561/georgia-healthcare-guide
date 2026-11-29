@@ -13,6 +13,9 @@ card_desc: "Лодка и тропа в Мартвили, подвесная т�
 updated: 2026-11-19
 published: 2026-11-19
 og: martvili-canyon-boat.webp
+geo: 42.4572, 42.3769
+map_cat: nature
+map_note: Изумрудная река в каньоне и прогулки на лодке.
 ---
 
 > [!facts] Коротко

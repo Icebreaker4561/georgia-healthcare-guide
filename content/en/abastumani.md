@@ -13,6 +13,9 @@ card_desc: "Mountain resort in Samtskhe-Javakheti: altitude, hot springs and wha
 updated: 2026-11-23
 published: 2026-11-23
 og: abastumani-resort-forest.webp
+geo: 41.7563, 42.8282
+map_cat: mount
+map_note: A forest resort with an old observatory.
 ---
 
 <!-- текст -->

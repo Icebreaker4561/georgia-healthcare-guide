@@ -13,6 +13,9 @@ card_desc: "The 40 m rock column near Chiatura: who may go up, the churches at i
 updated: 2026-11-22
 published: 2026-11-22
 og: katskhi-pillar-ground.webp
+geo: 42.2875, 43.2156
+map_cat: hist
+map_note: A church on top of a 40-metre rock pillar.
 ---
 
 <!-- текст -->

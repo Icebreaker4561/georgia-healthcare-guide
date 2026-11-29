@@ -14,6 +14,9 @@ home_fact: 2
 updated: 2026-11-23
 published: 2026-11-23
 og: abastumani-kurort-v-lesu.webp
+geo: 41.7563, 42.8282
+map_cat: mount
+map_note: Курорт в хвойном лесу и старая обсерватория.
 ---
 
 <!-- текст -->

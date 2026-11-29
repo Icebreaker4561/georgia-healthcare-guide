@@ -13,6 +13,9 @@ card_desc: The spa town two hours from Tbilisi: the spring, the pools, the natio
 updated: 2026-11-18
 published: 2026-11-18
 og: borjomi-park-spring.webp
+geo: 41.8389, 43.3792
+map_cat: nature
+map_note: A mineral-water spa town with a large park in the gorge.
 ---
 
 > [!facts] In short

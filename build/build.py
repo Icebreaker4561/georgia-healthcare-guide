@@ -20,6 +20,7 @@ import urllib.parse
 # «Прочитать с ИИ» — тот же модуль, что у статей 100doc.ge (стандарт, раздел 6а; владелец 19.11.2026)
 sys.path.insert(0, str(pathlib.Path.home() / "SEO_Vasiliy" / "tools"))
 import ai_read  # noqa: E402
+import gmap  # noqa: E402  карта достопримечательностей /map/, /ru/karta/ (владелец 29.11.2026)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = json.loads((ROOT / "build" / "site.json").read_text(encoding="utf-8"))
@@ -48,7 +49,7 @@ BLOG_EXTRA_CSS = re.search(r'EXTRA_CSS = """(.*?)"""', BLOG_BUILD, re.S).group(1
 BLOG_ANCHOR_JS = re.search(r'ANCHOR_JS = r"""(.*?)"""', BLOG_BUILD, re.S).group(1)
 CSS = "".join(squeeze(x) for x in (BLOG_CSS, BLOG_EXTRA_CSS, ai_read.CSS,
                                     (ROOT / "build" / "blog-cf.css").read_text(encoding="utf-8"),
-                                    (ROOT / "build" / "style.css").read_text(encoding="utf-8")))
+                                    (ROOT / "build" / "style.css").read_text(encoding="utf-8"), gmap.CSS))
 
 
 def tpl_part(rx):
@@ -422,6 +423,8 @@ def menu_html(page, pre):
         else:
             inner = f'<div class="mpanel"><ul>{"".join(link(p, p.get("nav") or p["card"]) for p in ms)}</ul></div>'
         parts.append(f'<details class="msec" name="menu" data-sec="{s}"><summary>{esc(SEC_LABEL[lang][s])}</summary>{inner}</details>')
+    cur = ' aria-current="page"' if page.get("layout") == "map" else ""
+    parts.append(f'<a class="mlink" href="{pre}{gmap.REL[lang]}"{cur}>{gmap.LABEL[lang]}</a>')
     return (f'<nav class="menu" aria-label="{UI[lang]["menu"]}"><div class="wrap mbar">{"".join(parts)}</div></nav>')
 
 
@@ -577,7 +580,8 @@ def page_html(page, meta, body, toc, faq):
     pages_same = [p for p in SITE["pages"] if p["lang"] == lang]
     home = next(p for p in pages_same if p["slug"] == "")
     is_home = page["slug"] == ""
-    arts = [p for p in pages_same if p["slug"]]
+    is_map = page.get("layout") == "map"
+    arts = [p for p in pages_same if p["slug"] and p.get("layout") != "map"]
     words = len(re.sub(r"<[^>]+>", " ", body).split())
     minutes = max(2, round(words / 220))
     # переводы
@@ -647,7 +651,13 @@ def page_html(page, meta, body, toc, faq):
                    "author": PERSON[lang], "publisher": ORG}
         if og_url:
             main_ld["image"] = og_url
+    if is_map:
+        main_ld = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": url(page) + "#page", "url": url(page),
+                   "name": meta["title"], "description": meta["description"], "inLanguage": lang,
+                   "datePublished": pub, "dateModified": upd, "publisher": ORG, "image": BASE + "assets/img/map/relief.webp"}
     ld = [main_ld, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs_ld}]
+    if is_map:
+        ld.append(gmap.ld(lang, url(page), meta["h1"]))
     if faq:
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
@@ -656,7 +666,7 @@ def page_html(page, meta, body, toc, faq):
     # «Коротко» — над текстом
     first_box = ""
     h1_plain = html.unescape(re.sub(r"<[^>]+>", "", inline(meta["h1"])))
-    ai_box = ai_read.block(lang, url(page), h1_plain, site=AI_SITE[lang]).replace("\n", "&#10;") if page["slug"] else ""
+    ai_box = ai_read.block(lang, url(page), h1_plain, site=AI_SITE[lang]).replace("\n", "&#10;") if page["slug"] and not is_map else ""
     if body.startswith('<aside class="box facts">'):
         cut = body.index("</aside>") + len("</aside>")
         first_box, body = body[:cut], body[cut:]
@@ -707,6 +717,8 @@ def page_html(page, meta, body, toc, faq):
                      f'{lead_box}{f"<aside class=\"side\">{toc_html}</aside>" if toc_html else ""}\n'
                      f'<div class="art-main"><div class="art-body"><article class="body">\n{body}\n</article></div>\n'
                      f'{rate}{share}{bio}{rel_html}</div>\n</div>')
+    if is_map:
+        main_html = gmap.main_html(lang, pre, meta, crumbs) + f"<script>{gmap.JS}</script>"
     footer_links = "".join(f'<li><a href="{href_to(p, pre)}">{esc(p.get("nav"))}</a></li>' for p in pages_same if p.get("nav"))
     sec_links = "".join(f'<li><a href="{home_href}#{s}">{tx(SEC_LABEL[lang][s])}</a></li>' for s in ("places", "health", "practical"))
     langs = "".join((f'<li><a href="{href_to(page, pre)}" aria-current="page" lang="{lang}">{lang.upper()}</a></li>' if L == lang else
@@ -752,7 +764,7 @@ def page_html(page, meta, body, toc, faq):
 <div class="cf-bottom"><p>© 2026 100doc.ge · {GUIDE_NAME[lang]}</p><nav class="cf-langs" aria-label="Language"><ul>{langs}</ul></nav></div>
 </div></div></footer>
 {f"<script>{ai_read.JS}</script>" if ai_box else ""}
-{f"<script>{TPL_RATE_JS}</script>" if not is_home else ""}
+{f"<script>{TPL_RATE_JS}</script>" if not is_home and not is_map else ""}
 <script>{BLOG_ANCHOR_JS}</script>
 <script>{MENU_JS}</script>
 </body>
@@ -801,12 +813,24 @@ def main():
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page_html(page, meta, body, toc, faq), encoding="utf-8")
         built.append((url(page), meta["updated"]))
+    llms = llms_txt()  # до карты: llms.txt — список статей (tests/test_domain_migration.py)
+    # карта: в site.json её нет — добавляется при сборке, чтобы у обеих версий были hreflang и меню
+    maps = [gmap.page(lang) for lang in ("en", "ru")]
+    SITE["pages"].extend(maps)
+    for page in maps:
+        page["_parsed"] = parse_md((ROOT / page["src"]).read_text(encoding="utf-8"), page)
+    for page in maps:
+        meta, body, toc, faq = page["_parsed"]
+        out = ROOT / out_rel(page)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(page_html(page, meta, body, toc, faq), encoding="utf-8")
+        built.append((url(page), meta["updated"]))
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>" for u, d in built]
     sm.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     (ROOT / "robots.txt").write_text(robots_txt(), encoding="utf-8")
-    (ROOT / "llms.txt").write_text(llms_txt(), encoding="utf-8")
+    (ROOT / "llms.txt").write_text(llms, encoding="utf-8")
     (ROOT / "assets" / "guide.css").write_text(CSS + "\n", encoding="utf-8")  # А2: один общий файл стилей
     print("собрано:", len(built))
     if SKIPPED:

@@ -13,6 +13,9 @@ card_desc: "Black Sea resort in Guria: magnetic sand and what sources say, swimm
 updated: 2026-11-21
 published: 2026-11-21
 og: ureki-beach.webp
+geo: 41.9969, 41.7781
+map_cat: sea
+map_note: A beach of black magnetic sand.
 ---
 
 <!-- текст -->

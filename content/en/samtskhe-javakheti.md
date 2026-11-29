@@ -13,6 +13,9 @@ card_desc: "Akhaltsikhe, Vardzia, Borjomi and the Javakheti Plateau: lakes, the 
 updated: 2026-11-23
 published: 2026-11-23
 og: samtskhe-javakheti-plateau.webp
+geo: 41.6389, 42.9861
+map_cat: hist
+map_note: Rabati fortress in Akhaltsikhe and the Javakheti plateau.
 ---
 
 <!-- текст -->

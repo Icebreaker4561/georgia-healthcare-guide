@@ -13,6 +13,9 @@ card_desc: Скальный город, Гори рядом, линия Южно
 updated: 2026-11-22
 published: 2026-11-19
 og: uplistsikhe-rock-town.webp
+geo: 41.9667, 44.2075
+map_cat: hist
+map_note: Древний пещерный город над Курой.
 ---
 
 > [!facts] Коротко

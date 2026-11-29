@@ -67,7 +67,8 @@ class Domain(unittest.TestCase):
     def test_sitemap(self):
         sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
         locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-        self.assertEqual(sorted(locs), sorted(NEW + rel(p) for p in SITE["pages"]))
+        # + карта /map/ и /ru/karta/ (в site.json её нет; владелец 29.11.2026 «Да, поправь обе»)
+        self.assertEqual(sorted(locs), sorted([NEW + rel(p) for p in SITE["pages"]] + [NEW + "map/", NEW + "ru/karta/"]))
 
     def test_robots(self):
         r = (ROOT / "robots.txt").read_text(encoding="utf-8")

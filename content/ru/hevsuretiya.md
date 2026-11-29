@@ -14,6 +14,9 @@ pair: khevsureti
 updated: 2026-11-22
 published: 2026-11-22
 og: khevsureti-datvisjvari-road.webp
+geo: 42.6583, 45.1569
+map_cat: mount
+map_note: Горный край и крепость-деревня Шатили.
 ---
 
 <!-- текст -->

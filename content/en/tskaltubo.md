@@ -13,6 +13,9 @@ card_desc: "The Soviet spa town near Kutaisi: radon baths and who should skip th
 updated: 2026-11-19
 published: 2026-11-19
 og: tskaltubo-spa-town.webp
+geo: 42.3264, 42.6006
+map_cat: nature
+map_note: A spa town of radon springs and old sanatoriums.
 ---
 
 > [!facts] In short

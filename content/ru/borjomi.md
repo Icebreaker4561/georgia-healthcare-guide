@@ -13,6 +13,9 @@ card_desc: Что посмотреть в Боржоми, серные басс�
 updated: 2026-11-19
 published: 2026-11-19
 og: borjomi-park-spring.webp
+geo: 41.8389, 43.3792
+map_cat: nature
+map_note: Курорт минеральных вод с большим парком в ущелье.
 ---
 
 > [!facts] Коротко

@@ -14,6 +14,9 @@ home_fact: 1
 updated: 2026-11-30
 published: 2026-11-30
 og: kobuleti-beach.webp
+geo: 41.8111, 41.7753
+map_cat: sea
+map_note: A seaside resort with a long beach north of Batumi.
 ---
 
 <!-- текст -->

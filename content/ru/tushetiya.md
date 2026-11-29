@@ -13,6 +13,9 @@ card_desc: "Дорога через Абано, сезон, нет аптек и
 updated: 2026-11-19
 published: 2026-11-19
 og: tusheti-abano-road.webp
+geo: 42.3789, 45.63
+map_cat: mount
+map_note: Высокогорье за перевалом Абано, куда ведёт одна дорога.
 ---
 
 > [!facts] Коротко

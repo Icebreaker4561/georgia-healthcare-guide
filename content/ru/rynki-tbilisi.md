@@ -16,6 +16,7 @@ home_fact: 1
 updated: 2026-11-25
 published: 2026-11-25
 og: rynki-tbilisi-suhoj-most.webp
+geo: 41.7225, 44.7925
 ---
 
 <!-- текст -->

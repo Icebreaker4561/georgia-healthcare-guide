@@ -13,6 +13,9 @@ card_desc: "Black Sea village on the Abkhazia line: the beach, the footbridge, s
 updated: 2026-11-21
 published: 2026-11-21
 og: anaklia-beach.webp
+geo: 42.3936, 41.5692
+map_cat: sea
+map_note: A sandy beach at the mouth of the Enguri.
 ---
 
 <!-- текст -->
