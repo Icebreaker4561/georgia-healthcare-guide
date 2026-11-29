@@ -16,6 +16,9 @@ home_fact: 2
 updated: 2026-11-23
 published: 2026-11-23
 og: samtshe-dzhavaheti-nagorye.webp
+geo: 41.6389, 42.9861
+map_cat: hist
+map_note: Крепость Рабати в Ахалцихе и Джавахетское нагорье.
 ---
 
 <!-- текст -->

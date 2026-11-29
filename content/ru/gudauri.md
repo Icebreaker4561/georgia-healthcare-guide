@@ -14,6 +14,10 @@ card_desc: Горнолыжный курорт в 120 км от Тбилиси: 
 updated: 2026-11-19
 published: 2026-11-19
 og: ski-patrol-slope.webp
+geo: 42.4758, 44.4786
+map_cat: mount
+map_note: Горнолыжный курорт у Военно-Грузинской дороги.
+map_name: Гудаури
 ---
 
 > [!facts] Коротко

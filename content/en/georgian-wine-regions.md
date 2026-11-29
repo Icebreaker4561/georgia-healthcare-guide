@@ -14,6 +14,7 @@ home_fact: 1
 updated: 2026-11-25
 published: 2026-11-25
 og: georgian-wine-regions-alazani.webp
+map: no
 ---
 
 <!-- текст -->

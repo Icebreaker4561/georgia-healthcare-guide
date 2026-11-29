@@ -13,6 +13,9 @@ card_desc: Главный город Кахетии: дорога через Г�
 updated: 2026-11-22
 published: 2026-11-22
 og: batonis-tsikhe.webp
+geo: 41.9167, 45.4833
+map_cat: city
+map_note: Сердце Кахети и винных маршрутов.
 ---
 
 <!-- текст -->

@@ -15,6 +15,9 @@ key: zugdidi-ru
 updated: 2026-11-22
 published: 2026-11-22
 og: zugdidi-dadiani-palace.webp
+geo: 42.5083, 41.8667
+map_cat: city
+map_note: Дворец Дадиани и дорога в Сванетию.
 ---
 
 <!-- текст -->

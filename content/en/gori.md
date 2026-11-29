@@ -13,6 +13,9 @@ card_desc: "Gori, Georgia: the Stalin Museum, the fortress hill, the road from T
 updated: 2026-11-22
 published: 2026-11-22
 og: gori-town.webp
+geo: 41.9842, 44.1158
+map_cat: city
+map_note: A town below Goris Tsikhe fortress and the gateway to Uplistsikhe.
 ---
 
 <!-- текст -->

@@ -13,6 +13,9 @@ region: west
 updated: 2026-11-22
 published: 2026-11-22
 og: katskhi-stolp.webp
+geo: 42.2875, 43.2156
+map_cat: hist
+map_note: Церковь на вершине сорокаметровой скалы.
 ---
 
 <!-- текст -->

@@ -13,6 +13,9 @@ card_desc: Gergeti, hikes, the winter road over the Jvari Pass, altitude and wha
 updated: 2026-11-18
 published: 2026-11-18
 og: gergeti-church.webp
+geo: 42.6575, 44.6453
+map_cat: mount
+map_note: Mount Kazbek and Gergeti church above Stepantsminda.
 ---
 
 > [!facts] In short

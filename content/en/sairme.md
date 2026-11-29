@@ -13,6 +13,9 @@ card_desc: "The forest spa resort in Imereti: drinking the springs, the road fro
 updated: 2026-11-23
 published: 2026-11-22
 og: sairme-resort-forest.webp
+geo: 41.9053, 42.7442
+map_cat: nature
+map_note: A mineral-water resort in a mountain forest.
 ---
 
 > [!facts] In short

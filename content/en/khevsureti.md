@@ -13,6 +13,9 @@ card_desc: "The tower villages beyond the Datvisjvari Pass: one narrow road, fog
 updated: 2026-11-22
 published: 2026-11-22
 og: khevsureti-datvisjvari-road.webp
+geo: 42.6583, 45.1569
+map_cat: mount
+map_note: A mountain region and the fortress village of Shatili.
 ---
 
 <!-- текст -->

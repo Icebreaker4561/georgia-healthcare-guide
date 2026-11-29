@@ -14,6 +14,7 @@ home_fact: 1
 updated: 2026-11-25
 published: 2026-11-25
 og: tbilisi-markets-dry-bridge.webp
+geo: 41.7225, 44.7925
 ---
 
 <!-- текст -->

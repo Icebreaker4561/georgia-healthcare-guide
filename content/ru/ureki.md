@@ -13,6 +13,9 @@ region: west
 updated: 2026-11-22
 published: 2026-11-22
 og: ureki-plyazh.webp
+geo: 41.9969, 41.7781
+map_cat: sea
+map_note: Пляж с чёрным магнитным песком.
 ---
 
 <!-- текст -->

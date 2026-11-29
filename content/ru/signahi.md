@@ -13,6 +13,9 @@ card_desc: Город любви и монастырь Бодбе, квеври,
 updated: 2026-11-19
 published: 2026-11-19
 og: sighnaghi-hill-town.webp
+geo: 41.6186, 45.9217
+map_cat: city
+map_note: Город на холме с видом на Алазанскую долину.
 ---
 
 > [!facts] Коротко

@@ -13,6 +13,9 @@ card_desc: "The half-desert cave monasteries near the Azerbaijan border: vipers 
 updated: 2026-11-19
 published: 2026-11-19
 og: gareja-cave-monastery.webp
+geo: 41.4473, 45.3765
+map_cat: hist
+map_note: A cave monastery in the semi-desert hills.
 ---
 
 

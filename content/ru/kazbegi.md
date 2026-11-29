@@ -13,6 +13,9 @@ card_desc: Гергети, маршруты, Военно-Грузинская �
 updated: 2026-11-18
 published: 2026-11-18
 og: gergeti-nad-stepantsmindoy.webp
+geo: 42.6575, 44.6453
+map_cat: mount
+map_note: Гора Казбек и церковь Гергети над Степанцминдой.
 ---
 
 > [!facts] Коротко

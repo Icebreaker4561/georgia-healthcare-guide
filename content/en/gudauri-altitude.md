@@ -14,6 +14,10 @@ card_desc: Altitude, patrols, mountain rescue, treatment in the capital and what
 updated: 2026-11-18
 published: 2026-11-17
 og: ski-patrol-slope.webp
+geo: 42.4758, 44.4786
+map_cat: mount
+map_note: A ski resort on the Georgian Military Road.
+map_name: Gudauri
 ---
 
 > [!facts] In short

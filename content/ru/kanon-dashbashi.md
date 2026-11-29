@@ -14,6 +14,9 @@ pair: dashbashi
 updated: 2026-11-21
 published: 2026-11-21
 og: dashbashi-kanon.webp
+geo: 41.5766, 44.1299
+map_cat: nature
+map_note: Стеклянный мост и водопады над каньоном.
 ---
 
 <!-- текст -->

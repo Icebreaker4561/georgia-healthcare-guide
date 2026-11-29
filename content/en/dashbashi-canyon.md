@@ -13,6 +13,9 @@ card_desc: "Dashbashi (Tsalka) Canyon and the Diamond Bridge: the road from Tbil
 updated: 2026-11-21
 published: 2026-11-21
 og: dashbashi-canyon.webp
+geo: 41.5766, 44.1299
+map_cat: nature
+map_note: A glass bridge and waterfalls above the canyon.
 ---
 
 <!-- текст -->

@@ -13,6 +13,7 @@ card_desc: Abanotubani, the fortress, the waterfall and who should be careful in
 updated: 2026-11-18
 published: 2026-11-18
 og: abanotubani-domes.webp
+geo: 41.7225, 44.7925
 ---
 
 > [!facts] In short

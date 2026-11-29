@@ -16,6 +16,7 @@ home_fact: 1
 updated: 2026-11-26
 published: 2026-11-26
 og: vinnye-regiony-gruzii-alazani.webp
+map: no
 ---
 
 <!-- текст -->

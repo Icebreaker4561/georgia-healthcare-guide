@@ -13,6 +13,7 @@ card_desc: Абанотубани и история бань, Нарикала �
 updated: 2026-11-19
 published: 2026-11-19
 og: abanotubani-domes.webp
+geo: 41.7225, 44.7925
 ---
 
 > [!facts] Коротко

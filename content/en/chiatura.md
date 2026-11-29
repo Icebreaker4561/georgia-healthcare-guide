@@ -13,6 +13,9 @@ card_desc: "The mining town of cable cars: old and new lines, the fare, the Kats
 updated: 2026-11-22
 published: 2026-11-21
 og: chiatura-cable-cars.webp
+geo: 42.2903, 43.2819
+map_cat: city
+map_note: A town of cable cars in the Kvirila gorge.
 ---
 
 <!-- текст -->

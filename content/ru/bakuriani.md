@@ -13,6 +13,9 @@ card_desc: Курорт над Боржоми на 1 700 м: дорога из �
 updated: 2026-11-20
 published: 2026-11-20
 og: didveli-beginners.webp
+geo: 41.75, 43.5333
+map_cat: mount
+map_note: Горнолыжный курорт в сосновом лесу.
 ---
 
 > [!facts] Коротко

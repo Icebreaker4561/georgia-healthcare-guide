@@ -13,6 +13,9 @@ card_desc: "The rock-hewn town near Gori: what to see, the occupied-region line 
 updated: 2026-11-22
 published: 2026-11-19
 og: uplistsikhe-rock-town.webp
+geo: 41.9667, 44.2075
+map_cat: hist
+map_note: An ancient rock-cut town above the Mtkvari.
 ---
 
 > [!facts] In short

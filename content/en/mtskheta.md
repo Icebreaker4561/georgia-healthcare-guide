@@ -13,6 +13,9 @@ card_desc: The old capital next to Tbilisi: what to see, the UNESCO site, summer
 updated: 2026-11-18
 published: 2026-11-18
 og: jvari-confluence.webp
+geo: 41.8464, 44.7194
+map_cat: hist
+map_note: The ancient capital where two rivers meet: Svetitskhoveli and Jvari.
 ---
 
 > [!facts] In short

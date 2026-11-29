@@ -14,6 +14,9 @@ pair: gori
 updated: 2026-11-21
 published: 2026-11-21
 og: gori-gorod.webp
+geo: 41.9842, 44.1158
+map_cat: city
+map_note: Город у крепости Горисцихе, отсюда едут в Уплисцихе.
 ---
 
 <!-- текст -->

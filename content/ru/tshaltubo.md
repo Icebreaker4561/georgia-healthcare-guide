@@ -13,6 +13,9 @@ card_desc: Радоновые ванны и противопоказания, и
 updated: 2026-11-19
 published: 2026-11-19
 og: tskaltubo-spa-town.webp
+geo: 42.3264, 42.6006
+map_cat: nature
+map_note: Курорт радоновых источников и старых санаториев.
 ---
 
 > [!facts] Коротко

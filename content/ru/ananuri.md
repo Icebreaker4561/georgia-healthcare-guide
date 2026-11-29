@@ -13,6 +13,9 @@ region: mountains
 updated: 2026-11-21
 published: 2026-11-21
 og: ananuri-krepost.webp
+geo: 42.1636, 44.7039
+map_cat: hist
+map_note: Крепость на берегу Жинвальского водохранилища.
 ---
 
 <!-- текст -->

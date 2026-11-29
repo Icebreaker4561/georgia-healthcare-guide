@@ -13,6 +13,9 @@ region: west
 updated: 2026-11-21
 published: 2026-11-21
 og: anakliya-plyazh.webp
+geo: 42.3936, 41.5692
+map_cat: sea
+map_note: Песчаный пляж у устья Ингури.
 ---
 
 <!-- текст -->

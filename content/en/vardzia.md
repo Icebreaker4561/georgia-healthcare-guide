@@ -13,6 +13,9 @@ card_desc: "Queen Tamar's cave city: what to see, the 2026 rockfall closure, ear
 updated: 2026-11-19
 published: 2026-11-19
 og: vardzia-cliff.webp
+geo: 41.3728, 43.2575
+map_cat: hist
+map_note: A 12th-century cave monastery carved into a cliff.
 ---
 
 > [!facts] In short

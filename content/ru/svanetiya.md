@@ -13,6 +13,9 @@ card_desc: Местиа и Ушгули, высоты, горная болезн
 updated: 2026-11-19
 published: 2026-11-19
 og: svaneti-towers.webp
+geo: 43.0456, 42.7297
+map_cat: mount
+map_note: Сванские башни, Местиа и Ушгули у подножия Шхары.
 ---
 
 > [!facts] Коротко

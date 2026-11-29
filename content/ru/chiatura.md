@@ -13,6 +13,9 @@ region: west
 updated: 2026-11-22
 published: 2026-11-21
 og: chiatura-kanatnye-dorogi.webp
+geo: 42.2903, 43.2819
+map_cat: city
+map_note: Город канатных дорог в ущелье Квирилы.
 ---
 
 <!-- текст -->

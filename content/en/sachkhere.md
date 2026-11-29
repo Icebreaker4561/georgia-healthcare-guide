@@ -13,6 +13,9 @@ card_desc: "A town in Upper Imereti: Modinakhe Castle, nearby churches and museu
 updated: 2026-11-22
 published: 2026-11-22
 og: sachkhere-town.webp
+geo: 42.3389, 43.4039
+map_cat: city
+map_note: A small town in Upper Imereti at the foot of the mountains.
 ---
 
 <!-- текст -->

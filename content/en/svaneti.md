@@ -13,6 +13,9 @@ card_desc: "The high valley of towers: Mestia, Ushguli, the trek, winter roads, 
 updated: 2026-11-19
 published: 2026-11-19
 og: svaneti-towers.webp
+geo: 43.0456, 42.7297
+map_cat: mount
+map_note: Svan towers, Mestia and Ushguli below Mount Shkhara.
 ---
 
 > [!facts] In short

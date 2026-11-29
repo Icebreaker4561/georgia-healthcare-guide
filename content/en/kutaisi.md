@@ -13,6 +13,9 @@ card_desc: "Georgia's third city: Bagrati and Gelati, arriving at the airport, w
 updated: 2026-11-19
 published: 2026-11-19
 og: kutaisi-rioni.webp
+geo: 42.2679, 42.7006
+map_cat: city
+map_note: An ancient city on the Rioni, close to Gelati and Bagrati.
 ---
 
 > [!facts] In short

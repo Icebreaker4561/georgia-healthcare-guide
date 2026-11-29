@@ -13,6 +13,9 @@ card_desc: "The remote valley over the Abano Pass: off-road only, June to Octobe
 updated: 2026-11-19
 published: 2026-11-19
 og: tusheti-abano-road.webp
+geo: 42.3789, 45.63
+map_cat: mount
+map_note: Highlands beyond the Abano Pass, reached by a single road.
 ---
 
 > [!facts] In short
