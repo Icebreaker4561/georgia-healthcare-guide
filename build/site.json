@@ -383,6 +383,14 @@
       "key": "ureki-ru"
     },
     {
+      "slug": "kobuleti",
+      "lang": "ru",
+      "src": "content/ru/kobuleti.md",
+      "kicker": "Путеводители",
+      "pair": "kobuleti",
+      "key": "kobuleti-ru"
+    },
+    {
       "slug": "abastumani",
       "lang": "ru",
       "src": "content/ru/abastumani.md",

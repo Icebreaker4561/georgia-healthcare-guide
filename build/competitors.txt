@@ -52,3 +52,5 @@ intui.travel
 sinaitaxi.com
 tripadvisor.co.uk
 tripadvisor.ie
+allmyworld.ru
+travelto.ru
