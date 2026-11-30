@@ -791,6 +791,14 @@
       "src": "content/en/batumi-botanical-garden.md",
       "kicker": "Destinations",
       "pair": "batumi-botanical-garden"
+    },
+    {
+      "slug": "botanicheskij-sad-batumi",
+      "lang": "ru",
+      "src": "content/ru/botanicheskij-sad-batumi.md",
+      "kicker": "Путеводители",
+      "pair": "batumi-botanical-garden",
+      "key": "batumi-botanical-garden-ru"
     }
   ],
   "name_ru": "Путеводитель по Грузии"
