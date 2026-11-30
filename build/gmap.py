@@ -27,14 +27,14 @@ MAJOR = {"tbilisi", "batumi", "kutaisi", "mtskheta", "borjomi", "sighnaghi", "ka
          "david-gareja", "ureki", "tusheti"}
 UI = {
     "ru": {"eyebrow": "Интерактивная карта", "all": "Все места", "more": "Подробнее", "more_full": "Подробнее о месте",
-           "route": "Маршрут", "route_aria": "Маршрут до места", "zin": "Приблизить", "zout": "Отдалить",
+           "route": "Маршрут", "route_aria": "Маршрут до места", "zin": "Приблизить", "zout": "Отдалить", "prev": "Предыдущие места", "next": "Следующие места",
            "cats": {"city": "Города", "mount": "Горы", "sea": "Море", "nature": "Природа", "hist": "История"},
            "geo": [["Чёрное море", 40.35, 42.1, 1], ["Россия", 44.6, 43.45, 0], ["Турция", 42.6, 41.05, 0],
                    ["Армения", 44.3, 40.95, 0], ["Азербайджан", 46.5, 41.15, 0]],
            "filter": "Что показать", "places": "Места на карте", "map_aria": "Карта Грузии с достопримечательностями",
            "credit": "Рельеф: Terrain Tiles (AWS Open Data). Граница: geoBoundaries, CC BY-SA 2.0. Фото и рисунки — путеводитель."},
     "en": {"eyebrow": "Interactive map", "all": "All places", "more": "Read more", "more_full": "Read more",
-           "route": "Directions", "route_aria": "Directions to the place", "zin": "Zoom in", "zout": "Zoom out",
+           "route": "Directions", "route_aria": "Directions to the place", "zin": "Zoom in", "zout": "Zoom out", "prev": "Previous places", "next": "Next places",
            "cats": {"city": "Cities", "mount": "Mountains", "sea": "Sea", "nature": "Nature", "hist": "History"},
            "geo": [["Black Sea", 40.35, 42.1, 1], ["Russia", 44.6, 43.45, 0], ["Turkey", 42.6, 41.05, 0],
                    ["Armenia", 44.3, 40.95, 0], ["Azerbaijan", 46.5, 41.15, 0]],
@@ -179,7 +179,11 @@ def main_html(lang, pre, meta, crumbs):
             f'<image href="{pre}assets/img/map/relief.webp" x="-60" y="-40" width="1120" height="640" preserveAspectRatio="none"/></svg>'
             f'<div class="gm-zoom"><button type="button" id="gm-zin" aria-label="{u["zin"]}">+</button>'
             f'<button type="button" id="gm-zout" aria-label="{u["zout"]}">−</button></div></div>'
+            f'<div class="gm-railw"><button type="button" class="gm-arr gm-l" id="gm-prev" aria-label="{u["prev"]}">'
+            f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>'
             f'<div class="gm-rail" id="gm-rail" aria-label="{u["places"]}">{slides}</div>'
+            f'<button type="button" class="gm-arr gm-r" id="gm-next" aria-label="{u["next"]}">'
+            f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>'
             f'<p class="gm-credit">{u["credit"]}</p></div>'
             f'<aside class="gm-side"><div class="gm-card" id="gm-card" aria-live="polite">{_card(lang, first, pre)}</div>'
             f'<ul class="gm-list" id="gm-list" aria-label="{u["places"]}">{items}</ul></aside></div></div>'
@@ -241,19 +245,21 @@ CSS = """
 .gm-item:hover,.gm-item.gm-on{background:var(--c-action-soft);text-decoration:none}
 .gm-item img{width:44px;height:44px;border-radius:10px;object-fit:cover;flex:none;background:#eef0f5}
 .gm-item small{display:block;font-weight:600;font-size:12px}
-.gm-rail{display:none;position:relative}
+.gm-railw{position:relative}
+.gm-arr{display:none}
+.gm-rail{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:4px -20px 0;padding:4px 20px 12px;scrollbar-width:none;position:relative}
+.gm-rail::-webkit-scrollbar{display:none}
+.gm-slide{flex:0 0 min(78%,320px);scroll-snap-align:center;border-radius:18px;border:1px solid var(--border);background:#fff;overflow:hidden;color:inherit;cursor:pointer;transition:box-shadow .15s,border-color .15s}
+.gm-slide:hover{border-color:#c7d0ff}
+.gm-slide.gm-on{border-color:var(--primary);box-shadow:0 0 0 1px var(--primary) inset}
+.gm-slide .gm-ph{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#eef0f5}
+.gm-slide .gm-in{padding:12px 14px 14px}
+.gm-slide b{display:block;font-size:17px;margin:6px 0 2px}
+.gm-slide p{margin:0 0 10px;font-size:13.5px;color:var(--text-2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.gm-more{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;background:var(--c-action-soft);color:var(--primary);font-weight:700;font-size:14px;text-decoration:none}
+.gm-slide .gm-btn2{min-height:44px}
 @media (max-width:999px){
   .gm-side{display:none}
-  .gm-rail{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:4px -20px 0;padding:4px 20px 12px;scrollbar-width:none}
-  .gm-rail::-webkit-scrollbar{display:none}
-  .gm-slide{flex:0 0 min(78%,320px);scroll-snap-align:center;border-radius:18px;border:1px solid var(--border);background:#fff;overflow:hidden;color:inherit;cursor:pointer;transition:box-shadow .15s,border-color .15s}
-  .gm-slide.gm-on{border-color:var(--primary);box-shadow:0 0 0 1px var(--primary) inset}
-  .gm-slide .gm-ph{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#eef0f5}
-  .gm-slide .gm-in{padding:12px 14px 14px}
-  .gm-slide b{display:block;font-size:17px;margin:6px 0 2px}
-  .gm-slide p{margin:0 0 10px;font-size:13.5px;color:var(--text-2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-  .gm-more{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;background:var(--c-action-soft);color:var(--primary);font-weight:700;font-size:14px;text-decoration:none}
-  .gm-slide .gm-btn2{min-height:44px}
 }
 @media (max-width:767px){
   .gm-lead{font-size:15px}
@@ -271,9 +277,25 @@ CSS = """
   .gm-side{display:flex;flex-direction:column;gap:12px;contain:size;min-height:0}
   .gm-card .gm-ph{aspect-ratio:16/8}
   .gm-card h2{margin-top:6px}
-  .gm-list{flex:1;min-height:0;overflow:auto}
+  .gm-list{display:none}
+  .gm-card{position:sticky;top:16px}
+  .gm-rail{display:flex;margin:12px 0 0;padding:2px 2px 8px;scroll-snap-type:x proximity;scroll-padding:0 2px}
+  .gm-slide{flex:0 0 206px;scroll-snap-align:start;border-radius:16px}
+  .gm-slide .gm-ph{aspect-ratio:16/9}
+  .gm-slide .gm-in{padding:10px 12px 12px}
+  .gm-slide b{font-size:15.5px;margin:4px 0 2px}
+  .gm-slide p{font-size:13px;margin-bottom:8px}
+  .gm-slide .gm-tag{font-size:11.5px}
+  .gm-slide .gm-more,.gm-slide .gm-btn2{min-height:40px;font-size:13.5px}
+  .gm-arr{display:flex;align-items:center;justify-content:center;position:absolute;top:calc(50% - 26px);z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:#fff;color:var(--text);cursor:pointer;box-shadow:0 4px 14px -4px rgba(16,24,32,.25);transition:opacity .15s,background .15s}
+  .gm-arr:hover{background:var(--soft)}
+  .gm-arr:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+  .gm-arr[disabled]{opacity:0;pointer-events:none}
+  .gm-arr svg{width:20px;height:20px}
+  .gm-arr.gm-l{left:-14px}
+  .gm-arr.gm-r{right:-14px}
 }
-@media (min-width:1000px) and (max-width:1199px){.gm-btns{grid-template-columns:1fr}.gm-list{display:none}}
+@media (min-width:1000px) and (max-width:1199px){.gm-card .gm-btns{grid-template-columns:1fr}}
 @media (min-width:1200px){.gm{padding:24px 32px 48px}.gm-layout{grid-template-columns:minmax(0,1fr) 360px}}
 @media (min-width:1400px){.gm-layout{grid-template-columns:minmax(0,1fr) 400px}}
 @media (min-width:1000px) and (max-height:820px){.gm-card .gm-ph{aspect-ratio:16/6.5}.gm-card p{margin-bottom:10px}}
@@ -335,12 +357,17 @@ function select(p,fromMap,instant){
     if(it&&it.offsetParent){var L=document.getElementById('gm-list');L.scrollTo({top:it.parentNode.offsetTop-L.clientHeight/2+it.offsetHeight/2,behavior:beh})}
   }
 }
+var rail=document.getElementById('gm-rail'),prev=document.getElementById('gm-prev'),next=document.getElementById('gm-next');
+function arrows(){prev.disabled=rail.scrollLeft<4;next.disabled=rail.scrollLeft+rail.clientWidth>rail.scrollWidth-4}
+function page(d){rail.scrollBy({left:d*Math.max(240,rail.clientWidth*0.8),behavior:RM.matches?'auto':'smooth'})}
+prev.addEventListener('click',function(){page(-1)});next.addEventListener('click',function(){page(1)});
+rail.addEventListener('scroll',arrows,{passive:true});addEventListener('resize',arrows);
 var chips=document.getElementById('gm-chips');
 chips.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
   filter=b.dataset.cat;chips.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
   document.querySelectorAll('.gm-item').forEach(function(i){i.parentNode.hidden=!!filter&&P[+i.dataset.id].cat!==filter});
   document.querySelectorAll('.gm-slide').forEach(function(i){i.hidden=!!filter&&P[+i.dataset.id].cat!==filter});
-  render();
+  render();rail.scrollLeft=0;arrows();
 })});
 document.querySelectorAll('.gm-item').forEach(function(it){var p=P[+it.dataset.id];
   it.addEventListener('mouseenter',function(){p.g.classList.add('gm-sel')});
@@ -370,7 +397,7 @@ svg.addEventListener('pointermove',function(e){
 function up(e){ptrs.delete(e.pointerId);pinch=null;if(!ptrs.size){svg.classList.remove('gm-drag');setTimeout(function(){moved=false},0)}else{var o=Array.from(ptrs.values())[0];last={x:o.clientX,y:o.clientY}}}
 svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);
 addEventListener('resize',function(){if(mob!==(innerWidth<768))return fit();vb.h=vb.w*ratio();clamp();render()});
-fit();select(P[C.first],true,true);
+fit();select(P[C.first],true,true);arrows();
 })();"""
 
 

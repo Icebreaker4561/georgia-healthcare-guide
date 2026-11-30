@@ -42,7 +42,20 @@ class MapDesktop(unittest.TestCase):
     def test_desktop_side_not_taller_than_map(self):
         d = media(gmap.CSS, "min-width:1000px")
         self.assertRegex(d, r"\.gm-side\{[^}]*contain:size", "правая колонка не должна задавать высоту ряда")
-        self.assertRegex(d, r"\.gm-list\{[^}]*flex:1[^}]*min-height:0", "список прокручивается внутри колонки")
+
+    def test_desktop_rail_under_map_no_side_list(self):
+        """Владелец 30.11.2026 «Да, заменить»: на компьютере карусель карточек под картой, списка справа нет."""
+        d = media(gmap.CSS, "min-width:1000px")
+        self.assertRegex(d, r"\.gm-rail\{[^}]*display:flex", "карусель видна на компьютере")
+        self.assertRegex(d, r"\.gm-list\{[^}]*display:none", "списка справа нет")
+        self.assertNotRegex(media(gmap.CSS, "max-width:999px"), r"\.gm-rail\{[^}]*display:flex",
+                            "карусель — общая для всех экранов, не только телефонов")
+        for lang, p in PAGES.items():
+            html = p.read_text()
+            col = html.split('class="gm-col"', 1)[1].split('class="gm-side"', 1)[0]
+            self.assertIn('id="gm-rail"', col, f"{lang}: карусель в колонке карты")
+            self.assertRegex(col, r'id="gm-prev"[^>]*aria-label="[^"]+"', f"{lang}: стрелка назад")
+            self.assertRegex(col, r'id="gm-next"[^>]*aria-label="[^"]+"', f"{lang}: стрелка вперёд")
 
     def test_desktop_map_height_grows_with_screen(self):
         d = media(gmap.CSS, "min-width:1000px")
