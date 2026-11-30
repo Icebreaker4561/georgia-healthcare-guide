@@ -56,7 +56,7 @@ Entry is free for those of pre-school age, people with disabilities, veterans of
 
 On some days — 1–2 January, 26 May, 1 June, Batumoba and one-day exhibitions — the director may allow free entry, for citizens and permanent residents only.
 
-<!-- схема: img/batumi-botanical-garden-tickets.webp | Infographic "Entrance prices on bbg.ge": GEL 25 standard ticket, anyone without a discount; GEL 10 citizens and residents, with a Georgian ID or permanent residence permit; GEL 5 students and pensioners, citizens or permanent residents, with an ID; GEL 2 school pupils, citizens, ID required; free for pre-school children, people with disabilities, veterans and other listed groups, bring an ID; hours on bbg.ge 09:00–17:30; checked 30 November 2026 | Standard entry is GEL 25; discounts need proof of citizenship or permanent residence -->
+<!-- схема: img/batumi-botanical-garden-tickets.webp | Infographic "Entrance prices on bbg.ge": GEL 25 standard ticket, anyone without a discount; GEL 10 citizens and residents, with a Georgian ID or permanent residence permit; GEL 5 students and pensioners, citizens or permanent residents, with an ID; GEL 2 school pupils, citizens, ID required; free for pre-school children, people with disabilities, veterans of the national armed forces and other listed groups, bring an ID; hours on bbg.ge 09:00–17:30; checked 30 November 2026 | Standard entry is GEL 25; discounts need proof of citizenship or permanent residence -->
 
 **Our tip.** Permanent residents: bring the ID that proves it. Check the price on bbg.ge on the day of your visit.
 
