@@ -500,6 +500,13 @@
       "pair": "kobuleti"
     },
     {
+      "slug": "batumi-beaches",
+      "lang": "en",
+      "src": "content/en/batumi-beaches.md",
+      "kicker": "Destinations",
+      "pair": "batumi-beaches"
+    },
+    {
       "slug": "kanon-dashbashi",
       "lang": "ru",
       "src": "content/ru/kanon-dashbashi.md",
