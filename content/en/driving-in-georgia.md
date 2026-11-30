@@ -125,7 +125,9 @@ Plan to arrive before dark, and in the cold months expect snow and closures high
 
 If you are at the wheel, do not drink at all. GOV.UK says: "Drink driving punishments can be severe.[^2] Georgia has a lower blood alcohol content limit than the UK, so avoid alcohol if driving."[^2]
 
-We give no figure for the limit: our sources do not quote one. Official advice also lists driving under the influence among common local habits,[^4] so, our tip, take extra care late in the evening.
+**The limit in the law.** Under Article 116 of the Code of Administrative Offences and its note 10, a driver counts as drunk with more than 0.3 per mille (‰) of ethanol in the blood.[^6] Above 0.3 and up to 0.7 ‰, the code suspends the driving licence for 6 months; above 0.7 ‰, or for refusing a test, for 1 year.[^6]
+
+Official advice also lists driving under the influence among common local habits,[^4] so, our tip, take extra care late in the evening.
 
 **Our tip.** If wine is part of the evening, leave the car at the hotel. Regulated taxis are white with roof-mounted taxi signs; use only officially marked ones.[^4]
 
@@ -168,7 +170,7 @@ No, in our reading of Articles 6–7: it covers harm you cause to others, with t
 
 ### Can I have one drink and still drive?
 
-Better not. GOV.UK says the blood alcohol limit is lower than in the UK and punishments can be severe, so avoid alcohol completely.[^2]
+Better not. The Code of Administrative Offences treats more than 0.3 per mille (‰) of ethanol in the blood as drunk driving.[^6] GOV.UK says punishments can be severe, so avoid alcohol completely.[^2]
 
 ### Do I need winter tyres?
 
@@ -189,6 +191,7 @@ Make the scene safe, dial 112 and ask for an ambulance if anyone is hurt, then c
 - [GOV.UK foreign travel advice: health](https://www.gov.uk/foreign-travel-advice/georgia/health)
 - [Government of Canada: travel advice and advisories](https://travel.gc.ca/destinations/georgia)
 - [Roads Department: road restrictions](https://georoad.gov.ge/en/restriction)
+- [matsne.gov.ge: Code of Administrative Offences of Georgia, Article 116 and its note 10 — the alcohol limit for drivers](https://matsne.gov.ge/en/document/view/28216)
 
 This guide is general information, not legal or medical advice: the law's current text and your doctor decide.
 

@@ -157,7 +157,7 @@ No. The UK government's [safety advice](https://www.gov.uk/foreign-travel-advice
 
 **The Canadian view.** The Government of Canada warns: "Georgia has a zero-tolerance policy for drinking and driving." It lists heavy fines, detention and a ban "for several months or years" among the penalties.[^12]
 
-**No figure.** The UK government says only that the limit is lower than the UK's, and the Government of Canada describes a zero-tolerance policy. More in [Drink Driving](https://guide.100doc.ge/driving-in-georgia/#alcohol).
+**The limit in Georgian law.** Under Article 116 of the Code of Administrative Offences and its note 10, a driver counts as drunk with more than 0.3 per mille (‰) of ethanol in the blood.[^19] If you drive, do not drink at all. More in [Drink Driving](https://guide.100doc.ge/driving-in-georgia/#alcohol).
 
 **Our tip.** After a long supra the night before, don't plan an early start at the wheel.
 
@@ -195,7 +195,7 @@ Early signs look like being drunk. Travel Aware's list for 12–48 hours after d
 
 ### Can I drink chacha and drive?
 
-No. The UK government says the limit is lower than in the UK, and the Government of Canada describes a zero-tolerance policy.[^5][^12]
+No. Under Georgian law, more than 0.3 per mille (‰) of ethanol in a driver's blood counts as drunk driving.[^19] The UK government says the limit is lower than in the UK, and the Government of Canada describes a zero-tolerance policy.[^5][^12]
 
 ### How do you drink chacha?
 
@@ -225,6 +225,7 @@ At most UK airports, liquids in containers over 100 ml cannot go through securit
 - [NHS: Tips on cutting down on alcohol](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/)
 - [GOV.UK: Hand luggage restrictions — liquids](https://www.gov.uk/hand-luggage-restrictions/liquids)
 - [GOV.UK: Bringing goods into the UK for personal use — arriving in Great Britain](https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain)
+- [matsne.gov.ge: Code of Administrative Offences of Georgia, Article 116 and its note 10 — the alcohol limit for drivers](https://matsne.gov.ge/en/document/view/28216)
 
 This guide is general information, not medical advice: the doctor decides on your care.
 
