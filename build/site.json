@@ -799,6 +799,13 @@
       "kicker": "Путеводители",
       "pair": "batumi-botanical-garden",
       "key": "batumi-botanical-garden-ru"
+    },
+    {
+      "slug": "tbilisi-sea",
+      "lang": "en",
+      "src": "content/en/tbilisi-sea.md",
+      "kicker": "Destinations",
+      "pair": "tbilisi-sea"
     }
   ],
   "name_ru": "Путеводитель по Грузии"
