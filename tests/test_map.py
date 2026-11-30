@@ -208,7 +208,8 @@ class MapPages(unittest.TestCase):
             for s in sel.split(","):
                 s = s.strip()
                 if s and not s.startswith(("from", "to", "@")):
-                    self.assertTrue(s.startswith((".gm", ".mlink", ".mbar .mlink")), f"селектор без префикса gm: {s}")
+                    # .page.map — расширение страницы карты на компьютере; владелец 30.11.2026 «Разрешить .page.map»
+                    self.assertTrue(s.startswith((".gm", ".mlink", ".mbar .mlink")) or s == ".page.map", f"селектор без префикса gm: {s}")
 
 
 class MapAutoUpdate(unittest.TestCase):
