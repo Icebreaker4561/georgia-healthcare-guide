@@ -391,6 +391,14 @@
       "key": "kobuleti-ru"
     },
     {
+      "slug": "plyazhi-batumi",
+      "lang": "ru",
+      "src": "content/ru/plyazhi-batumi.md",
+      "kicker": "Путеводители",
+      "pair": "batumi-beaches",
+      "key": "plyazhi-batumi"
+    },
+    {
       "slug": "abastumani",
       "lang": "ru",
       "src": "content/ru/abastumani.md",
