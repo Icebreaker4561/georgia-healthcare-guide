@@ -813,6 +813,13 @@
       "src": "content/en/shekvetili.md",
       "kicker": "Destinations",
       "pair": "shekvetili"
+    },
+    {
+      "slug": "gonio-fortress",
+      "lang": "en",
+      "src": "content/en/gonio-fortress.md",
+      "kicker": "Destinations",
+      "pair": "gonio"
     }
   ],
   "name_ru": "Путеводитель по Грузии"
