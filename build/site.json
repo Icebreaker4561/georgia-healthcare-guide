@@ -784,6 +784,13 @@
       "kicker": "Полезное",
       "pair": "easter",
       "key": "easter-ru"
+    },
+    {
+      "slug": "batumi-botanical-garden",
+      "lang": "en",
+      "src": "content/en/batumi-botanical-garden.md",
+      "kicker": "Destinations",
+      "pair": "batumi-botanical-garden"
     }
   ],
   "name_ru": "Путеводитель по Грузии"
