@@ -143,8 +143,7 @@ def _card(lang, q, pre):
             f'<a class="gm-btn2" href="{esc(_route(q))}" target="_blank" rel="noopener">{_ROUTE_SVG}{u["route"]}</a></div></div>')
 
 
-_ROUTE_SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
-              'stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>')
+_ROUTE_SVG = ('<svg class="gm-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.6l10.4 10.4L12 22.4 1.6 12z" fill="currentColor"/><path d="M8.6 15.5v-3.2a1.6 1.6 0 0 1 1.6-1.6h5.2M13 8.2l2.6 2.5-2.6 2.5" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>')  # как в Google Картах: ромб со стрелкой поворота
 
 
 def main_html(lang, pre, meta, crumbs):
@@ -240,6 +239,7 @@ CSS = """
 .gm-btn2{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;min-width:48px;padding:0 14px;border-radius:12px;border:1px solid var(--border);color:var(--text);text-decoration:none;font-weight:700;font-size:14px;background:#fff}
 .gm-btn2:hover{background:var(--soft);text-decoration:none}
 .gm-btn2 svg{width:18px;height:18px}
+.gm-btn2 .gm-dir{width:20px;height:20px;color:var(--primary)}
 .gm-list{position:relative;list-style:none;margin:0;border:1px solid var(--border);border-radius:20px;padding:8px;overflow:auto;min-height:160px}
 .gm-item{display:flex;align-items:center;gap:12px;min-height:56px;padding:6px 8px;border-radius:12px;font-weight:600;font-size:14.5px;color:var(--text);text-decoration:none}
 .gm-item:hover,.gm-item.gm-on{background:var(--c-action-soft);text-decoration:none}
@@ -341,7 +341,7 @@ function render(){
 var RM=matchMedia('(prefers-reduced-motion: reduce)');
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function tag(c){var col=C.colors[c];return '<span class="gm-tag" style="color:'+col+';background:color-mix(in srgb,'+col+' 10%,#fff)"><svg viewBox="0 0 24 24" aria-hidden="true">'+C.icons[c]+'</svg>'+esc(C.cats[c])+'</span>'}
-var RSVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>';
+var RSVG='<svg class="gm-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.6l10.4 10.4L12 22.4 1.6 12z" fill="currentColor"/><path d="M8.6 15.5v-3.2a1.6 1.6 0 0 1 1.6-1.6h5.2M13 8.2l2.6 2.5-2.6 2.5" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 function route(p){return 'https://www.google.com/maps/dir/?api=1&amp;destination='+p.lat+','+p.lon}
 var imgBase=C.relief.replace('assets/img/map/relief.webp','');
 function select(p,fromMap,instant){
