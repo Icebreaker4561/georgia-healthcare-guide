@@ -820,6 +820,14 @@
       "src": "content/en/gonio-fortress.md",
       "kicker": "Destinations",
       "pair": "gonio"
+    },
+    {
+      "slug": "gonio",
+      "lang": "ru",
+      "src": "content/ru/gonio.md",
+      "kicker": "Путеводители",
+      "pair": "gonio",
+      "key": "gonio-ru"
     }
   ],
   "name_ru": "Путеводитель по Грузии"
