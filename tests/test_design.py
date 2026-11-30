@@ -92,7 +92,8 @@ class DesignTest(unittest.TestCase):
         bad = []
         for key, (p, h) in self.pages.items():
             hrefs = re.findall(r'<link rel="stylesheet" href="([^"]+)">', h)
-            if BASE + "assets/guide.css" not in [urllib.parse.urljoin(BASE + rel(p), x) for x in hrefs]:
+            # ?v=… — версия файла стилей, сравниваем без неё; владелец 30.11.2026 «Да, с версией»
+            if BASE + "assets/guide.css" not in [urllib.parse.urljoin(BASE + rel(p), x).split("?")[0] for x in hrefs]:
                 bad.append(key)
             if "<style>" in h and len(re.search(r"<style>(.*?)</style>", h, re.S).group(1)) > 2000:
                 bad.append(f"{key}: общий CSS снова встроен в страницу")

@@ -742,7 +742,7 @@ def page_html(page, meta, body, toc, faq):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap"></noscript>
-<link rel="stylesheet" href="{pre}assets/guide.css">
+<link rel="stylesheet" href="{pre}assets/guide.css?v={css_version()}">
 {ld_html}
 </head>
 <body>
@@ -835,6 +835,12 @@ def main():
     print("собрано:", len(built))
     if SKIPPED:
         print("нет строки в таблице главной (в «Коротко» нет пункта со сноской):", ", ".join(SKIPPED))
+
+
+def css_version():
+    """Версия общего файла стилей для ссылки: sha1 содержимого — браузер не держит старый CSS после выкатки (владелец 30.11.2026)."""
+    import hashlib
+    return hashlib.sha1((CSS + "\n").encode("utf-8")).hexdigest()[:10]
 
 
 if __name__ == "__main__":
