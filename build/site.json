@@ -806,6 +806,13 @@
       "src": "content/en/tbilisi-sea.md",
       "kicker": "Destinations",
       "pair": "tbilisi-sea"
+    },
+    {
+      "slug": "shekvetili",
+      "lang": "en",
+      "src": "content/en/shekvetili.md",
+      "kicker": "Destinations",
+      "pair": "shekvetili"
     }
   ],
   "name_ru": "Путеводитель по Грузии"
