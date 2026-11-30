@@ -67,6 +67,8 @@ The garden is about 9~km from the city and was founded in 1912 by professor Andr
 
 **Our tip: wear shoes for slopes.** The garden rises from sea level to 220~m, so expect steady ups and downs. In summer, go in the morning and carry water.
 
+Tickets, the bus there, the electric bus inside the garden and tips for children and older visitors are in our full guide, [Batumi Botanical Garden](https://guide.100doc.ge/batumi-botanical-garden/).
+
 <!-- схема: img/batumi-botanical-garden.webp | Craft paper illustration, not a photo of the real garden: a subtropical garden with palms and dense trees on a green hillside above the sea | Our tip: the garden rises to 220 m, so wear shoes for slopes, and in summer go in the morning -->
 
 ## Batumi beach and the sea {#beach}
