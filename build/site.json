@@ -828,6 +828,14 @@
       "kicker": "Путеводители",
       "pair": "gonio",
       "key": "gonio-ru"
+    },
+    {
+      "slug": "peshchera-prometeya",
+      "lang": "ru",
+      "src": "content/ru/peshchera-prometeya.md",
+      "kicker": "Путеводители",
+      "pair": "prometheus-cave",
+      "key": "peshchera-prometeya-ru"
     }
   ],
   "name_ru": "Путеводитель по Грузии"
