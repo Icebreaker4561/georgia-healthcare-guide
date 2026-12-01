@@ -155,7 +155,7 @@ Both are about 33~km inland, on the Adjaristskali river. A GoBatumi [article fro
 
 **The waterfall.** It is across the road from the bridge, about a 5-minute walk.
 
-**Help is further away.** The Government of Canada's [travel advice](https://travel.gc.ca/destinations/georgia) warns: "In rural areas, there are shortages of medical supplies and personnel."[^16] Our tip: wear shoes with grip on wet rocks by the river, carry water and keep 112 saved on your phone.
+**Help is further away.** The Government of Canada's [travel advice](https://travel.gc.ca/destinations/georgia) warns: "In rural areas, there are shortages of medical supplies and personnel."[^16] Our tip: wear shoes with grip on wet rocks by the river, carry water and keep 112 saved on your phone. More in our [Makhuntseti Waterfall](https://guide.100doc.ge/makhuntseti-waterfall/) guide: getting there, cold water and help nearby.
 
 ## Getting to Batumi from Tbilisi {#getting-there}
 

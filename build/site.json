@@ -515,6 +515,13 @@
       "pair": "batumi-beaches"
     },
     {
+      "slug": "makhuntseti-waterfall",
+      "lang": "en",
+      "src": "content/en/makhuntseti-waterfall.md",
+      "kicker": "Destinations",
+      "pair": "makhuntseti"
+    },
+    {
       "slug": "kanon-dashbashi",
       "lang": "ru",
       "src": "content/ru/kanon-dashbashi.md",
