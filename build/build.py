@@ -515,9 +515,9 @@ def host(u):
     return re.sub(r"^https?://(www\.)?", "", u).split("/")[0]
 
 
-HOME_MAP = {"ru": ("Карта Грузии", "{n} мест из путеводителя на карте с рельефом: города, горы, море, природа и история.",
+HOME_MAP = {"ru": ("Карта Грузии", "{n} {w} из путеводителя на карте с рельефом: города, горы, море, природа и история.",
                    "Открыть карту", "Рельефная карта Грузии"),
-            "en": ("Map of Georgia", "{n} places from the guide on a relief map: cities, mountains, the coast, nature and history.",
+            "en": ("Map of Georgia", "{n} {w} from the guide on a relief map: cities, mountains, the coast, nature and history.",
                    "Open the map", "Relief map of Georgia")}
 
 
@@ -525,9 +525,10 @@ def home_map_html(lang, pre):
     """Карточка-ссылка на карту с главной (владелец 02.12.2026). Число мест — столько же, сколько точек на карте."""
     t, d, go, alt = HOME_MAP[lang]
     n = len(gmap.pins(lang))
+    w = plural_ru(n, "место", "места", "мест") if lang == "ru" else "places"
     return (f'<a class="home-map" href="{pre}{gmap.REL[lang]}"><img src="{pre}assets/img/map/relief-home.webp" alt="{alt}" '
-            f'width="720" height="405" loading="lazy" decoding="async"><span class="home-map-in"><span class="home-map-t">{t}</span>'
-            f'<span class="home-map-d">{d.format(n=n)}</span><span class="home-map-go">{go} <span aria-hidden="true">→</span></span>'
+            f'width="720" height="405" decoding="async"><span class="home-map-in"><span class="home-map-t">{t}</span>'
+            f'<span class="home-map-d">{d.format(n=n, w=w)}</span><span class="home-map-go">{go} <span aria-hidden="true">→</span></span>'
             f'</span></a>')
 
 
