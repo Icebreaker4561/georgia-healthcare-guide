@@ -17,6 +17,7 @@ map_note: A waterfall in the Adjaristskali valley, with a medieval arched bridge
 updated: 2026-12-01
 published: 2026-12-01
 og: makhuntseti-route.webp
+map_img: makhuntseti-waterfall.webp
 ---
 
 <!-- текст -->

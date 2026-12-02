@@ -515,6 +515,22 @@ def host(u):
     return re.sub(r"^https?://(www\.)?", "", u).split("/")[0]
 
 
+HOME_MAP = {"ru": ("Карта Грузии", "{n} мест из путеводителя на карте с рельефом: города, горы, море, природа и история.",
+                   "Открыть карту", "Рельефная карта Грузии"),
+            "en": ("Map of Georgia", "{n} places from the guide on a relief map: cities, mountains, the coast, nature and history.",
+                   "Open the map", "Relief map of Georgia")}
+
+
+def home_map_html(lang, pre):
+    """Карточка-ссылка на карту с главной (владелец 02.12.2026). Число мест — столько же, сколько точек на карте."""
+    t, d, go, alt = HOME_MAP[lang]
+    n = len(gmap.pins(lang))
+    return (f'<a class="home-map" href="{pre}{gmap.REL[lang]}"><img src="{pre}assets/img/map/relief-home.webp" alt="{alt}" '
+            f'width="720" height="405" loading="lazy" decoding="async"><span class="home-map-in"><span class="home-map-t">{t}</span>'
+            f'<span class="home-map-d">{d.format(n=n)}</span><span class="home-map-go">{go} <span aria-hidden="true">→</span></span>'
+            f'</span></a>')
+
+
 def glance_html(page, pre, home_bullets):
     """Таблица «Грузия коротко»: строка на каждую статью языка; 1-я — 112, 2-я — страховка для въезда (макет 22.11.2026)."""
     lang = page["lang"]
@@ -691,7 +707,7 @@ def page_html(page, meta, body, toc, faq):
         head = f'<h1>{inline(meta["h1"])}</h1>{lead}{trust}<div class="byline"><p class="meta">{dates}</p></div>{chips}'
         home_bullets = re.findall(r"^> - (.*)$", (ROOT / page["src"]).read_text(encoding="utf-8"), re.M)
         main_html = (f'<div class="hero"><div class="wrap"><header class="art-head">{head}</header></div></div>\n'
-                     f'<div class="art-main">{first_box}{glance_html(page, pre, home_bullets)}{hubs_html(page, pre)}'
+                     f'<div class="art-main">{first_box}{home_map_html(lang, pre)}{glance_html(page, pre, home_bullets)}{hubs_html(page, pre)}'
                      f'<div class="art-body"><article class="body home-body">\n{body}\n</article></div></div>')
     else:
         lead = f'<p class="lead">{inline(meta["lead"])}</p>' if meta.get("lead") else ""

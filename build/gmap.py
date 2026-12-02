@@ -72,6 +72,8 @@ def _url(p):
 
 def _photo(p, f):
     key = p.get("key") or p["slug"]
+    if f.get("map_img") and (ROOT / "assets" / "img" / key / f["map_img"]).exists():
+        return f"assets/img/{key}/{f['map_img']}"  # своя квадратная картинка для карты, если og — схема
     og = f.get("og")
     if not og:
         return ""
@@ -137,7 +139,7 @@ def _also(q):
 def _card(lang, q, pre):
     u = UI[lang]
     extra = _also(q)
-    return (f'<img class="gm-ph" src="{pre}{q["img"]}" alt="{esc(q["name"])}" width="640" height="400" decoding="async">'
+    return (f'<img class="gm-ph" src="{pre}{q["img"]}" alt="{esc(q["name"])}" width="720" height="720" decoding="async">'
             f'<div class="gm-in">{_tag(lang, q["cat"])}<h2>{esc(q["name"])}</h2><p>{esc(q["note"])}</p>{extra}'
             f'<div class="gm-btns"><a class="gm-btn" href="{esc(q["links"][0]["url"])}">{u["more_full"]}<span aria-hidden="true">→</span></a>'
             f'<a class="gm-btn2" href="{esc(_route(q))}" target="_blank" rel="noopener">{_ROUTE_SVG}{u["route"]}</a></div></div>')
@@ -225,7 +227,7 @@ CSS = """
 .gm-geo.gm-seaname{fill:#7ea3c4;font-style:italic;letter-spacing:.3em}
 .gm-credit{margin:8px 2px 0;font-size:11.5px;color:var(--muted)}
 .gm-card{flex:none;border-radius:20px;background:#fff;overflow:hidden;box-shadow:0 1px 0 var(--border),0 12px 32px -20px rgba(16,24,32,.4);border:1px solid var(--border)}
-.gm-card .gm-ph{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;background:#eef0f5}
+.gm-card .gm-ph{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#eef0f5}
 .gm-in{padding:16px}
 .gm-tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:4px 10px 4px 6px;border-radius:999px}
 .gm-tag svg{width:16px;height:16px}
@@ -275,7 +277,6 @@ CSS = """
   .gm-col{container-type:inline-size}
   .gm-box{aspect-ratio:auto;height:clamp(460px,calc(100dvh - 210px),720px);max-height:64cqw}
   .gm-side{display:flex;flex-direction:column;gap:12px;contain:size;min-height:0}
-  .gm-card .gm-ph{aspect-ratio:16/8}
   .gm-card h2{margin-top:6px}
   .gm-list{display:none}
   .gm-card{position:sticky;top:16px}
@@ -298,7 +299,7 @@ CSS = """
 @media (min-width:1000px) and (max-width:1199px){.gm-card .gm-btns{grid-template-columns:1fr}}
 @media (min-width:1200px){.gm{padding:24px 32px 48px}.gm-layout{grid-template-columns:minmax(0,1fr) 360px}}
 @media (min-width:1400px){.gm-layout{grid-template-columns:minmax(0,1fr) 400px}}
-@media (min-width:1000px) and (max-height:820px){.gm-card .gm-ph{aspect-ratio:16/6.5}.gm-card p{margin-bottom:10px}}
+@media (min-width:1000px) and (max-height:820px){.gm-card p{margin-bottom:10px}}
 @media (prefers-reduced-motion:reduce){.gm-pin .gm-body,.gm-slide,.gm-chips button,.gm-btn{transition:none}}
 """
 
@@ -347,7 +348,7 @@ var imgBase=C.relief.replace('assets/img/map/relief.webp','');
 function select(p,fromMap,instant){
   sel=p;render();
   var also=p.links.slice(1).map(function(l){return '<li><a href="'+esc(l.url)+'">'+esc(l.title)+'</a></li>'}).join('');
-  document.getElementById('gm-card').innerHTML='<img class="gm-ph" src="'+imgBase+p.img+'" alt="'+esc(p.name)+'" width="640" height="400" decoding="async"><div class="gm-in">'+tag(p.cat)+'<h2>'+esc(p.name)+'</h2><p>'+esc(p.note)+'</p>'+(also?'<ul class="gm-also">'+also+'</ul>':'')+'<div class="gm-btns"><a class="gm-btn" href="'+esc(p.links[0].url)+'">'+esc(C.ui.more_full)+'<span aria-hidden="true">→</span></a><a class="gm-btn2" href="'+route(p)+'" target="_blank" rel="noopener">'+RSVG+esc(C.ui.route)+'</a></div></div>';
+  document.getElementById('gm-card').innerHTML='<img class="gm-ph" src="'+imgBase+p.img+'" alt="'+esc(p.name)+'" width="720" height="720" decoding="async"><div class="gm-in">'+tag(p.cat)+'<h2>'+esc(p.name)+'</h2><p>'+esc(p.note)+'</p>'+(also?'<ul class="gm-also">'+also+'</ul>':'')+'<div class="gm-btns"><a class="gm-btn" href="'+esc(p.links[0].url)+'">'+esc(C.ui.more_full)+'<span aria-hidden="true">→</span></a><a class="gm-btn2" href="'+route(p)+'" target="_blank" rel="noopener">'+RSVG+esc(C.ui.route)+'</a></div></div>';
   document.querySelectorAll('.gm-item,.gm-slide').forEach(function(i){i.classList.toggle('gm-on',+i.dataset.id===p.id)});
   if(fromMap){
     var beh=instant||RM.matches?'auto':'smooth';
