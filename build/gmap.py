@@ -160,8 +160,8 @@ def main_html(lang, pre, meta, crumbs):
         f'width="44" height="44" loading="lazy" decoding="async"><span>{esc(q["name"])}<small style="color:{COLOR[q["cat"]]}">'
         f'{esc(u["cats"][q["cat"]])}</small></span></a></li>' for q in ps)
     slides = "".join(
-        f'<div class="gm-slide" data-id="{q["id"]}"><img class="gm-ph" src="{pre}{q["img"]}" alt="{esc(q["name"])}" width="640" '
-        f'height="360" loading="lazy" decoding="async"><div class="gm-in">{_tag(lang, q["cat"])}<b>{esc(q["name"])}</b>'
+        f'<div class="gm-slide" data-id="{q["id"]}"><img class="gm-ph" src="{pre}{q["img"]}" alt="{esc(q["name"])}" width="720" '
+        f'height="720" loading="lazy" decoding="async"><div class="gm-in">{_tag(lang, q["cat"])}<b>{esc(q["name"])}</b>'
         f'<p>{esc(q["note"])}</p>{_also(q)}<div class="gm-btns"><a class="gm-more" href="{esc(q["links"][0]["url"])}">{u["more"]} →</a>'
         f'<a class="gm-btn2" href="{esc(_route(q))}" target="_blank" rel="noopener" aria-label="{u["route_aria"]}">{_ROUTE_SVG}</a>'
         f'</div></div></div>' for q in ps)
@@ -254,7 +254,7 @@ CSS = """
 .gm-slide{flex:0 0 min(78%,320px);scroll-snap-align:center;border-radius:18px;border:1px solid var(--border);background:#fff;overflow:hidden;color:inherit;cursor:pointer;transition:box-shadow .15s,border-color .15s}
 .gm-slide:hover{border-color:#c7d0ff}
 .gm-slide.gm-on{border-color:var(--primary);box-shadow:0 0 0 1px var(--primary) inset}
-.gm-slide .gm-ph{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#eef0f5}
+.gm-slide .gm-ph{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#eef0f5}
 .gm-slide .gm-in{padding:12px 14px 14px}
 .gm-slide b{display:block;font-size:17px;margin:6px 0 2px}
 .gm-slide p{margin:0 0 10px;font-size:13.5px;color:var(--text-2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -282,7 +282,6 @@ CSS = """
   .gm-card{position:sticky;top:16px}
   .gm-rail{display:flex;margin:12px 0 0;padding:2px 2px 8px;scroll-snap-type:x proximity;scroll-padding:0 2px}
   .gm-slide{flex:0 0 206px;scroll-snap-align:start;border-radius:16px}
-  .gm-slide .gm-ph{aspect-ratio:16/9}
   .gm-slide .gm-in{padding:10px 12px 12px}
   .gm-slide b{font-size:15.5px;margin:4px 0 2px}
   .gm-slide p{font-size:13px;margin-bottom:8px}
