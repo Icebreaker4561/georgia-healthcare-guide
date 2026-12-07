@@ -837,6 +837,14 @@
       "pair": "tbilisi-sea"
     },
     {
+      "slug": "tbilisskoe-more",
+      "lang": "ru",
+      "src": "content/ru/tbilisskoe-more.md",
+      "kicker": "Путеводители",
+      "pair": "tbilisi-sea",
+      "key": "tbilisi-sea-ru"
+    },
+    {
       "slug": "shekvetili",
       "lang": "en",
       "src": "content/en/shekvetili.md",
