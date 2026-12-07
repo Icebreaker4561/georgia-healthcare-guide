@@ -399,6 +399,14 @@
       "key": "plyazhi-batumi"
     },
     {
+      "slug": "vodopad-mahuncheti",
+      "lang": "ru",
+      "src": "content/ru/vodopad-mahuncheti.md",
+      "kicker": "Путеводители",
+      "pair": "makhuntseti",
+      "key": "makhuntseti-ru"
+    },
+    {
       "slug": "abastumani",
       "lang": "ru",
       "src": "content/ru/abastumani.md",
