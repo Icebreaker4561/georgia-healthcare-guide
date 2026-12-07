@@ -852,6 +852,14 @@
       "pair": "shekvetili"
     },
     {
+      "slug": "shekvetili",
+      "lang": "ru",
+      "src": "content/ru/shekvetili.md",
+      "kicker": "Путеводители",
+      "pair": "shekvetili",
+      "key": "shekvetili-ru"
+    },
+    {
       "slug": "gonio-fortress",
       "lang": "en",
       "src": "content/en/gonio-fortress.md",
