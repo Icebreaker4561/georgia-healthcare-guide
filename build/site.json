@@ -508,6 +508,13 @@
       "pair": "kobuleti"
     },
     {
+      "slug": "upper-lars-border",
+      "lang": "en",
+      "src": "content/en/upper-lars-border.md",
+      "kicker": "Practical",
+      "pair": "upper-lars"
+    },
+    {
       "slug": "batumi-beaches",
       "lang": "en",
       "src": "content/en/batumi-beaches.md",
