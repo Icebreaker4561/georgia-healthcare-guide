@@ -1,7 +1,7 @@
 ---
-title: "Martvili Canyon, Okatse Canyon and Prometheus Cave Guide"
+title: "Martvili Canyon and Okatse Canyon: Day Trip from Kutaisi"
 description: "Martvili Canyon, the Okatse hanging trail and Prometheus Cave from Kutaisi: distances, the boat, rules for children and rain, Monday closures and medical help."
-h1: "Martvili Canyon, Okatse Canyon and Prometheus Cave: a day trip from Kutaisi, with the safety rules"
+h1: "Martvili Canyon and Okatse Canyon: a day trip from Kutaisi, with the safety rules"
 kicker: Destinations · 2026
 lead: Martvili Canyon, the Okatse hanging trail and Prometheus Cave are three protected natural sites about an hour by car from Kutaisi, run by the Agency of Protected Areas. This guide covers the boat, the trails, the cave, opening hours and Mondays, the rules for rain and children, and medical help. Figures come from the park's site, nationalparks.ge, and official travel advice; sources are at the end.
 crumb: Martvili Canyon
@@ -86,7 +86,7 @@ Plan 2–3 hours on foot: a forest path, a 780~m hanging trail fixed to the clif
 
 ## Prometheus Cave (Kumistavi) {#prometheus}
 
-The cave is in the village of Kumistavi, Tskaltubo municipality, about 34~km from Kutaisi.[^10] The [park's page](https://nationalparks.ge/en/site/prometheuscave) says: "There are 22 halls found, where just 6 halls are open for tourists. It is possible to walk through the length of 1420 meters."[^8]
+The cave is in the village of Kumistavi, Tskaltubo municipality, about 34~km from Kutaisi.[^10] The [park's page](https://nationalparks.ge/en/site/prometheuscave) says: "There are 22 halls found, where just 6 halls are open for tourists. It is possible to walk through the length of 1420 meters."[^8] For hours, tickets, the cold inside and who may find the visit hard, see [Prometheus Cave](https://guide.100doc.ge/prometheus-cave/).
 
 **Status.** The park's page lists the cave, like the canyon, as a Natural Monument in the IUCN classification.[^8]
 
