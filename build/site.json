@@ -858,6 +858,13 @@
       "kicker": "Путеводители",
       "pair": "prometheus-cave",
       "key": "peshchera-prometeya-ru"
+    },
+    {
+      "slug": "prometheus-cave",
+      "lang": "en",
+      "src": "content/en/prometheus-cave.md",
+      "kicker": "Destinations",
+      "pair": "prometheus-cave"
     }
   ],
   "name_ru": "Путеводитель по Грузии"
